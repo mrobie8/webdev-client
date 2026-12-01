@@ -1,6 +1,6 @@
 import Connection from "./Connection";
 import Todos from "./Todos";
-// import Users from "../../(kambaz)/account/users/page";
+import Users from "../../(kambaz)/account/users/page";
 
 export default function Lab6() {
   return (
@@ -10,7 +10,7 @@ export default function Lab6() {
       <hr className="my-4" />
       <Todos />
       <hr className="my-4" />
-      {/* <Users /> */}
+      <Users />
     </div>
   );
 }

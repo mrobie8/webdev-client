@@ -11,7 +11,7 @@ export default function Todos() {
   const findAll = async () => setTodos(await client.findAllTodos());
   const findCompleted = async () => setTodos(await client.findCompletedTodos());
   useEffect(() => {
-    void findAll();
+    client.findAllTodos().then(setTodos);
   }, []);
 
   const create = async () => {
